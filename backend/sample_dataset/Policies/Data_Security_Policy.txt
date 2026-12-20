@@ -1,0 +1,6 @@
+CORPORATE DATA SECURITY & ACCESS CONTROL POLICY (SEC-101)
+Section 1: Password & Authentication Governance
+Multi-Factor Authentication (MFA) is strictly enforced for all institutional systems. Passwords must be a minimum of 14 characters incorporating uppercase, lowercase, numbers, and symbols. Passwords expire every 90 days.
+
+Section 2: Data Classification
+Data is categorized into: Public, Internal, Confidential, and Restricted. Customer PII and proprietary source code are classified as Restricted and require encrypted storage at rest (AES-256).

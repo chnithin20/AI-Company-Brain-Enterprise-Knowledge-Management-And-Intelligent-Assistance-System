@@ -1,0 +1,9 @@
+PROJECT APOLLO: NEXT-GEN CLOUD KNOWLEDGE PLATFORM INITIATIVE
+Section 1: Project Goals & Scope
+Project Apollo aims to unify company knowledge management across global offices using hybrid retrieval vector architecture. Target completion date is Q4 2024.
+
+Section 2: Core Deliverables & Milestones
+- Phase 1 (Q1 2024): Document parsing and FAISS vector indexing pipeline.
+- Phase 2 (Q2 2024): BM25 sparse keyword search integration with Reciprocal Rank Fusion (RRF).
+- Phase 3 (Q3 2024): Grounded LLM answer generation with strict anti-hallucination controls.
+- Phase 4 (Q4 2024): Enterprise security accreditation and global deployment.

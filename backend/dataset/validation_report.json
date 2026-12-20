@@ -1,0 +1,88 @@
+{
+  "checks": [
+    {
+      "check": "No duplicate project IDs",
+      "status": "PASS",
+      "detail": "All unique"
+    },
+    {
+      "check": "No duplicate employee IDs",
+      "status": "PASS",
+      "detail": "80 employees, all unique"
+    },
+    {
+      "check": "All project owners are valid employees",
+      "status": "PASS",
+      "detail": "All valid"
+    },
+    {
+      "check": "All project PMs are valid employees",
+      "status": "PASS",
+      "detail": "All valid"
+    },
+    {
+      "check": "All project teams are valid",
+      "status": "PASS",
+      "detail": "All valid"
+    },
+    {
+      "check": "All SVCX dependencies reference valid shared services",
+      "status": "PASS",
+      "detail": "All valid"
+    },
+    {
+      "check": "All PRJ dependencies reference valid projects",
+      "status": "PASS",
+      "detail": "All valid"
+    },
+    {
+      "check": "Answerable eval questions have supporting record IDs",
+      "status": "PASS",
+      "detail": "All have records"
+    },
+    {
+      "check": "Unanswerable questions have no supporting records",
+      "status": "PASS",
+      "detail": "All correct"
+    },
+    {
+      "check": "All employees have team assignments",
+      "status": "PASS",
+      "detail": "80 employees, all assigned"
+    },
+    {
+      "check": "All project budgets are positive integers",
+      "status": "PASS",
+      "detail": "All valid"
+    },
+    {
+      "check": "Start dates are before planned end dates",
+      "status": "PASS",
+      "detail": "All valid"
+    },
+    {
+      "check": "Key output file exists: employees.csv",
+      "status": "PASS",
+      "detail": "Present"
+    },
+    {
+      "check": "Key output file exists: projects.csv",
+      "status": "PASS",
+      "detail": "Present"
+    },
+    {
+      "check": "Key output file exists: metadata.json",
+      "status": "PASS",
+      "detail": "Present"
+    },
+    {
+      "check": "Key output file exists: all_questions.jsonl",
+      "status": "PASS",
+      "detail": "Present"
+    }
+  ],
+  "warnings": [],
+  "errors": [],
+  "passed": 16,
+  "failed": 0
+}

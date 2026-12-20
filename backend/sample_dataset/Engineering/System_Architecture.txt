@@ -1,0 +1,6 @@
+ENGINEERING ARCHITECTURE STANDARDS & BEST PRACTICES (ENG-305)
+Section 1: Microservices Architecture
+All core engineering services must expose OpenAPI v3 compliant HTTP APIs. Services must use Docker containers and deploy via Kubernetes pipelines. System logging must adhere to JSON formatted stdout.
+
+Section 2: Code Review and Security Scanning
+Every Pull Request requires at least two approval reviews before merging into the main branch. Static application security testing (SAST) and dependency vulnerability checks run automatically in the CI/CD pipeline.

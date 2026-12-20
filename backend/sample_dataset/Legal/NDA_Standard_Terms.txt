@@ -1,0 +1,6 @@
+STANDARD NON-DISCLOSURE AGREEMENT (NDA-LEGAL-400)
+Section 1: Definition of Confidential Information
+Confidential Information includes all non-public technical, operational, financial, and product strategy documentation shared between AI Company and external contractors or clients.
+
+Section 2: Duration of Obligations
+Receiving party agrees to maintain strict confidentiality of disclosed proprietary materials for a period of five (5) years following the termination of engagement.
